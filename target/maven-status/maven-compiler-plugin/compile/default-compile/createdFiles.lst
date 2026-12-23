@@ -22,6 +22,7 @@ com\knowhub\util\FileUtil.class
 com\knowhub\dao\CategoryDAO.class
 com\knowhub\servlet\SettingsServlet.class
 com\knowhub\util\JdbcTemplate$RowMapper.class
+com\knowhub\util\PasswordUtil.class
 com\knowhub\filter\AppInitListener.class
 com\knowhub\util\SnippetUtil.class
 com\knowhub\entity\User.class
@@ -37,7 +38,6 @@ com\knowhub\util\JdbcTemplate.class
 com\knowhub\service\QaService.class
 com\knowhub\util\JsonUtil.class
 com\knowhub\service\UserService.class
-com\knowhub\servlet\DownloadServlet.class
 com\knowhub\dao\JdbcQaRecordDAO.class
 com\knowhub\service\SearchService.class
 com\knowhub\servlet\LoginServlet.class

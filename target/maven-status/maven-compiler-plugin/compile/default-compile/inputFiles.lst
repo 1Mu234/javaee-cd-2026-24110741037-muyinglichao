@@ -26,7 +26,6 @@ D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\service\UserService.java
 D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\servlet\AdminUserServlet.java
 D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\servlet\CategoryServlet.java
 D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\servlet\DocumentServlet.java
-D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\servlet\DownloadServlet.java
 D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\servlet\LoginServlet.java
 D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\servlet\QaServlet.java
 D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\servlet\RegisterServlet.java
@@ -42,5 +41,6 @@ D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\util\FileUtil.java
 D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\util\HikariDataSourceHolder.java
 D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\util\JdbcTemplate.java
 D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\util\JsonUtil.java
+D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\util\PasswordUtil.java
 D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\util\PoiUtil.java
 D:\JAVAEE\源码\KnowHub\src\main\java\com\knowhub\util\SnippetUtil.java

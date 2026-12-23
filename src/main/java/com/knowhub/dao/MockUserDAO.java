@@ -54,6 +54,14 @@ public class MockUserDAO implements UserDAO {
     }
 
     @Override
+    public boolean updatePassword(Integer id, String password) {
+        User u = findById(id);
+        if (u == null) return false;
+        u.setPassword(password);
+        return true;
+    }
+
+    @Override
     public boolean updateAiConfig(Integer id, String apiKey, String baseUrl, String model) {
         User u = findById(id);
         if (u == null) return false;

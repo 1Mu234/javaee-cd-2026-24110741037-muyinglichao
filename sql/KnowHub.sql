@@ -9,12 +9,17 @@ USE knowhub;
 
 -- ---------------- users ----------------
 CREATE TABLE users (
-    id        INT AUTO_INCREMENT PRIMARY KEY,
-    username  VARCHAR(64)  NOT NULL UNIQUE,
-    password  VARCHAR(128) NOT NULL,
-    nickname  VARCHAR(64)  NOT NULL,
-    role      VARCHAR(32)  NOT NULL DEFAULT 'user',
-    INDEX idx_username (username)
+    id          INT AUTO_INCREMENT PRIMARY KEY,
+    username    VARCHAR(64)  NOT NULL UNIQUE,
+    password    VARCHAR(255) NOT NULL,
+    nickname    VARCHAR(64)  NOT NULL,
+    role        VARCHAR(32)  NOT NULL DEFAULT 'user',
+    status      VARCHAR(16)  NOT NULL DEFAULT 'pending',
+    api_key     VARCHAR(255) DEFAULT NULL,
+    ai_base_url VARCHAR(255) DEFAULT NULL,
+    ai_model    VARCHAR(128) DEFAULT NULL,
+    INDEX idx_username (username),
+    INDEX idx_status (status)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 -- ---------------- categories ----------------
@@ -54,9 +59,19 @@ CREATE TABLE qa_records (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 -- ---------------- seed ----------------
-INSERT INTO users (username, password, nickname, role) VALUES
-    ('admin', '123456', 'Admin', 'admin'),
-    ('user',  '123456', 'User',  'user');
+-- 密码暂存明文 123456；首次登录成功后会自动升级为 BCrypt 哈希（见 UserService.login）
+INSERT INTO users (username, password, nickname, role, status) VALUES
+    ('admin', '123456', 'Admin', 'admin', 'approved'),
+    ('user',  '123456', 'User',  'user',  'approved');
+
+-- =========================================================
+-- 已有旧库迁移（如果你的库是旧版表结构，执行下面 ALTER 即可，无需重建）
+-- ALTER TABLE users ADD COLUMN status VARCHAR(16) NOT NULL DEFAULT 'approved';
+-- ALTER TABLE users ADD COLUMN api_key VARCHAR(255) DEFAULT NULL;
+-- ALTER TABLE users ADD COLUMN ai_base_url VARCHAR(255) DEFAULT NULL;
+-- ALTER TABLE users ADD COLUMN ai_model VARCHAR(128) DEFAULT NULL;
+-- ALTER TABLE users MODIFY COLUMN password VARCHAR(255) NOT NULL;
+-- ========================================================
 
 INSERT INTO categories (name, description) VALUES
     ('Tech',    'Technical docs'),

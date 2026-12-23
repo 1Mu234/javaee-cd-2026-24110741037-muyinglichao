@@ -69,6 +69,17 @@ public class JdbcDocumentDAO implements DocumentDAO {
     }
 
     @Override
+    public List<Document> findByKeyword(String keyword, int limit) {
+        if (keyword == null || keyword.isBlank() || limit <= 0) return java.util.Collections.emptyList();
+        String like = "%" + keyword + "%";
+        return JdbcTemplate.queryList(
+                "SELECT id, title, file_name, file_path, content_type, file_size," +
+                "       category_id, content, upload_time FROM documents" +
+                " WHERE title LIKE ? OR content LIKE ? ORDER BY upload_time DESC LIMIT ?",
+                JdbcDocumentDAO::map, like, like, limit);
+    }
+
+    @Override
     public boolean update(Document doc) {
         if (doc == null || doc.getId() == null) return false;
         return JdbcTemplate.update(

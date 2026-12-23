@@ -67,6 +67,12 @@ public class JdbcUserDAO implements UserDAO {
     }
 
     @Override
+    public boolean updatePassword(Integer id, String password) {
+        if (id == null) return false;
+        return JdbcTemplate.update("UPDATE users SET password = ? WHERE id = ?", password, id) > 0;
+    }
+
+    @Override
     public boolean updateAiConfig(Integer id, String apiKey, String baseUrl, String model) {
         if (id == null) return false;
         return JdbcTemplate.update(

@@ -1,0 +1,12 @@
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+src/main/resources/db.properties
+src/main/resources/ai.properties
+uploads/
+logs/
+*.log
+.DS_Store
+Thumbs.db

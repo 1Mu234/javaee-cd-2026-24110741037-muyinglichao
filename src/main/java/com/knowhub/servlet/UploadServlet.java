@@ -78,6 +78,12 @@ public class UploadServlet extends HttpServlet {
             req.setAttribute("categoryList", categoryService.list());
             req.getRequestDispatcher("/document/upload.jsp").forward(req, resp);
             return;
+        } catch (Exception e) {
+            System.err.println("[UploadServlet] 上传失败: " + e.getMessage());
+            req.setAttribute("msg", "上传失败：文档解析或保存出错，请重试或更换文件");
+            req.setAttribute("categoryList", categoryService.list());
+            req.getRequestDispatcher("/document/upload.jsp").forward(req, resp);
+            return;
         }
 
         resp.sendRedirect(req.getContextPath() + "/document");

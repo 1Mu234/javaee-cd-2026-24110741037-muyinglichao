@@ -36,16 +36,9 @@ public class SearchService {
             }
         }
 
-        // 2. 兜底：内存 contains
+        // 2. 兜底：由 DAO 层按关键词过滤（JDBC 走参数化 LIKE，Mock 走 Stream），避免全表加载
         if (result.isEmpty()) {
-            String lower = keyword.toLowerCase();
-            for (Document d : documentDAO.findAll()) {
-                if ((d.getTitle() != null && d.getTitle().toLowerCase().contains(lower))
-                        || (d.getContent() != null && d.getContent().toLowerCase().contains(lower))) {
-                    result.add(d);
-                    if (result.size() >= size) break;
-                }
-            }
+            result = documentDAO.findByKeyword(keyword, size);
         }
         return result;
     }

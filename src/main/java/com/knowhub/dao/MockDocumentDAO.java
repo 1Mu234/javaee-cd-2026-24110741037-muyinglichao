@@ -41,6 +41,17 @@ public class MockDocumentDAO implements DocumentDAO {
     }
 
     @Override
+    public java.util.List<Document> findByKeyword(String keyword, int limit) {
+        if (keyword == null || keyword.isBlank() || limit <= 0) return java.util.Collections.emptyList();
+        String lower = keyword.toLowerCase();
+        return dataList.stream()
+                .filter(d -> (d.getTitle() != null && d.getTitle().toLowerCase().contains(lower))
+                        || (d.getContent() != null && d.getContent().toLowerCase().contains(lower)))
+                .limit(limit)
+                .toList();
+    }
+
+    @Override
     public boolean update(Document doc) {
         if (doc == null || doc.getId() == null) return false;
         for (int i = 0; i < dataList.size(); i++) {
