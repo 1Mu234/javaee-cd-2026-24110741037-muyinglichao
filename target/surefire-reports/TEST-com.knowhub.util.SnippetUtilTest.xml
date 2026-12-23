@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.knowhub.util.SnippetUtilTest" time="0.317" tests="13" errors="13" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="GBK"/>
+    <property name="java.class.path" value="D:\JAVAEE\源码\KnowHub\target\test-classes;D:\JAVAEE\源码\KnowHub\target\classes;C:\Users\MU\.m2\repository\jakarta\platform\jakarta.jakartaee-web-api\11.0.0\jakarta.jakartaee-web-api-11.0.0.jar;C:\Users\MU\.m2\repository\jakarta\platform\jakarta.jakartaee-core-api\11.0.0\jakarta.jakartaee-core-api-11.0.0.jar;C:\Users\MU\.m2\repository\jakarta\ws\rs\jakarta.ws.rs-api\4.0.0\jakarta.ws.rs-api-4.0.0.jar;C:\Users\MU\.m2\repository\jakarta\json\jakarta.json-api\2.1.3\jakarta.json-api-2.1.3.jar;C:\Users\MU\.m2\repository\jakarta\json\bind\jakarta.json.bind-api\3.0.1\jakarta.json.bind-api-3.0.1.jar;C:\Users\MU\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\MU\.m2\repository\jakarta\interceptor\jakarta.interceptor-api\2.2.0\jakarta.interceptor-api-2.2.0.jar;C:\Users\MU\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-api\4.1.0\jakarta.enterprise.cdi-api-4.1.0.jar;C:\Users\MU\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\MU\.m2\repository\jakarta\enterprise\jakarta.enterprise.lang-model\4.1.0\jakarta.enterprise.lang-model-4.1.0.jar;C:\Users\MU\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.1.0\jakarta.servlet-api-6.1.0.jar;C:\Users\MU\.m2\repository\jakarta\servlet\jsp\jakarta.servlet.jsp-api\4.0.0\jakarta.servlet.jsp-api-4.0.0.jar;C:\Users\MU\.m2\repository\jakarta\data\jakarta.data-api\1.0.1\jakarta.data-api-1.0.1.jar;C:\Users\MU\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-el-api\4.1.0\jakarta.enterprise.cdi-el-api-4.1.0.jar;C:\Users\MU\.m2\repository\jakarta\el\jakarta.el-api\6.0.1\jakarta.el-api-6.0.1.jar;C:\Users\MU\.m2\repository\jakarta\faces\jakarta.faces-api\4.1.2\jakarta.faces-api-4.1.2.jar;C:\Users\MU\.m2\repository\jakarta\websocket\jakarta.websocket-api\2.2.0\jakarta.websocket-api-2.2.0.jar;C:\Users\MU\.m2\repository\jakarta\websocket\jakarta.websocket-client-api\2.2.0\jakarta.websocket-client-api-2.2.0.jar;C:\Users\MU\.m2\repository\jakarta\ejb\jakarta.ejb-api\4.0.1\jakarta.ejb-api-4.0.1.jar;C:\Users\MU\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\MU\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\MU\.m2\repository\jakarta\validation\jakarta.validation-api\3.1.1\jakarta.validation-api-3.1.1.jar;C:\Users\MU\.m2\repository\jakarta\authentication\jakarta.authentication-api\3.1.0\jakarta.authentication-api-3.1.0.jar;C:\Users\MU\.m2\repository\jakarta\security\enterprise\jakarta.security.enterprise-api\4.0.0\jakarta.security.enterprise-api-4.0.0.jar;C:\Users\MU\.m2\repository\jakarta\enterprise\concurrent\jakarta.enterprise.concurrent-api\3.1.1\jakarta.enterprise.concurrent-api-3.1.1.jar;C:\Users\MU\.m2\repository\jakarta\servlet\jsp\jstl\jakarta.servlet.jsp.jstl-api\3.0.0\jakarta.servlet.jsp.jstl-api-3.0.0.jar;C:\Users\MU\.m2\repository\org\glassfish\web\jakarta.servlet.jsp.jstl\3.0.1\jakarta.servlet.jsp.jstl-3.0.1.jar;C:\Users\MU\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\MU\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\MU\.m2\repository\org\apache\poi\poi\5.3.0\poi-5.3.0.jar;C:\Users\MU\.m2\repository\commons-codec\commons-codec\1.17.0\commons-codec-1.17.0.jar;C:\Users\MU\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\MU\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\MU\.m2\repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;C:\Users\MU\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\MU\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\MU\.m2\repository\org\apache\poi\poi-ooxml\5.3.0\poi-ooxml-5.3.0.jar;C:\Users\MU\.m2\repository\org\apache\poi\poi-ooxml-lite\5.3.0\poi-ooxml-lite-5.3.0.jar;C:\Users\MU\.m2\repository\org\apache\xmlbeans\xmlbeans\5.2.1\xmlbeans-5.2.1.jar;C:\Users\MU\.m2\repository\org\apache\commons\commons-compress\1.26.2\commons-compress-1.26.2.jar;C:\Users\MU\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\MU\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\MU\.m2\repository\org\apache\pdfbox\pdfbox\3.0.4\pdfbox-3.0.4.jar;C:\Users\MU\.m2\repository\org\apache\pdfbox\pdfbox-io\3.0.4\pdfbox-io-3.0.4.jar;C:\Users\MU\.m2\repository\org\apache\pdfbox\fontbox\3.0.4\fontbox-3.0.4.jar;C:\Users\MU\.m2\repository\commons-logging\commons-logging\1.3.4\commons-logging-1.3.4.jar;C:\Users\MU\.m2\repository\com\mysql\mysql-connector-j\8.4.0\mysql-connector-j-8.4.0.jar;C:\Users\MU\.m2\repository\com\google\protobuf\protobuf-java\3.25.1\protobuf-java-3.25.1.jar;C:\Users\MU\.m2\repository\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar;C:\Users\MU\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\MU\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.1.3\junit-jupiter-api-6.1.3.jar;C:\Users\MU\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\MU\.m2\repository\org\junit\platform\junit-platform-commons\6.1.3\junit-platform-commons-6.1.3.jar;C:\Users\MU\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\MU\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\MU\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.1.3\junit-jupiter-engine-6.1.3.jar;C:\Users\MU\.m2\repository\org\junit\platform\junit-platform-engine\6.1.3\junit-platform-engine-6.1.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Shanghai"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CN"/>
+    <property name="sun.boot.library.path" value="D:\Java\jdk21\bin"/>
+    <property name="sun.java.command" value="C:\Users\MU\AppData\Local\Temp\surefire13995688669375716538\surefirebooter-20261030094211890_3.jar C:\Users\MU\AppData\Local\Temp\surefire13995688669375716538 2026-10-30T09-41-56_225-jvmRun1 surefire-20261030094211890_1tmp surefire_0-20261030094211890_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\JAVAEE\源码\KnowHub\target\test-classes;D:\JAVAEE\源码\KnowHub\target\classes;C:\Users\MU\.m2\repository\jakarta\platform\jakarta.jakartaee-web-api\11.0.0\jakarta.jakartaee-web-api-11.0.0.jar;C:\Users\MU\.m2\repository\jakarta\platform\jakarta.jakartaee-core-api\11.0.0\jakarta.jakartaee-core-api-11.0.0.jar;C:\Users\MU\.m2\repository\jakarta\ws\rs\jakarta.ws.rs-api\4.0.0\jakarta.ws.rs-api-4.0.0.jar;C:\Users\MU\.m2\repository\jakarta\json\jakarta.json-api\2.1.3\jakarta.json-api-2.1.3.jar;C:\Users\MU\.m2\repository\jakarta\json\bind\jakarta.json.bind-api\3.0.1\jakarta.json.bind-api-3.0.1.jar;C:\Users\MU\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\MU\.m2\repository\jakarta\interceptor\jakarta.interceptor-api\2.2.0\jakarta.interceptor-api-2.2.0.jar;C:\Users\MU\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-api\4.1.0\jakarta.enterprise.cdi-api-4.1.0.jar;C:\Users\MU\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\MU\.m2\repository\jakarta\enterprise\jakarta.enterprise.lang-model\4.1.0\jakarta.enterprise.lang-model-4.1.0.jar;C:\Users\MU\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.1.0\jakarta.servlet-api-6.1.0.jar;C:\Users\MU\.m2\repository\jakarta\servlet\jsp\jakarta.servlet.jsp-api\4.0.0\jakarta.servlet.jsp-api-4.0.0.jar;C:\Users\MU\.m2\repository\jakarta\data\jakarta.data-api\1.0.1\jakarta.data-api-1.0.1.jar;C:\Users\MU\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-el-api\4.1.0\jakarta.enterprise.cdi-el-api-4.1.0.jar;C:\Users\MU\.m2\repository\jakarta\el\jakarta.el-api\6.0.1\jakarta.el-api-6.0.1.jar;C:\Users\MU\.m2\repository\jakarta\faces\jakarta.faces-api\4.1.2\jakarta.faces-api-4.1.2.jar;C:\Users\MU\.m2\repository\jakarta\websocket\jakarta.websocket-api\2.2.0\jakarta.websocket-api-2.2.0.jar;C:\Users\MU\.m2\repository\jakarta\websocket\jakarta.websocket-client-api\2.2.0\jakarta.websocket-client-api-2.2.0.jar;C:\Users\MU\.m2\repository\jakarta\ejb\jakarta.ejb-api\4.0.1\jakarta.ejb-api-4.0.1.jar;C:\Users\MU\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\MU\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\MU\.m2\repository\jakarta\validation\jakarta.validation-api\3.1.1\jakarta.validation-api-3.1.1.jar;C:\Users\MU\.m2\repository\jakarta\authentication\jakarta.authentication-api\3.1.0\jakarta.authentication-api-3.1.0.jar;C:\Users\MU\.m2\repository\jakarta\security\enterprise\jakarta.security.enterprise-api\4.0.0\jakarta.security.enterprise-api-4.0.0.jar;C:\Users\MU\.m2\repository\jakarta\enterprise\concurrent\jakarta.enterprise.concurrent-api\3.1.1\jakarta.enterprise.concurrent-api-3.1.1.jar;C:\Users\MU\.m2\repository\jakarta\servlet\jsp\jstl\jakarta.servlet.jsp.jstl-api\3.0.0\jakarta.servlet.jsp.jstl-api-3.0.0.jar;C:\Users\MU\.m2\repository\org\glassfish\web\jakarta.servlet.jsp.jstl\3.0.1\jakarta.servlet.jsp.jstl-3.0.1.jar;C:\Users\MU\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\MU\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\MU\.m2\repository\org\apache\poi\poi\5.3.0\poi-5.3.0.jar;C:\Users\MU\.m2\repository\commons-codec\commons-codec\1.17.0\commons-codec-1.17.0.jar;C:\Users\MU\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\MU\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\MU\.m2\repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;C:\Users\MU\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\MU\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\MU\.m2\repository\org\apache\poi\poi-ooxml\5.3.0\poi-ooxml-5.3.0.jar;C:\Users\MU\.m2\repository\org\apache\poi\poi-ooxml-lite\5.3.0\poi-ooxml-lite-5.3.0.jar;C:\Users\MU\.m2\repository\org\apache\xmlbeans\xmlbeans\5.2.1\xmlbeans-5.2.1.jar;C:\Users\MU\.m2\repository\org\apache\commons\commons-compress\1.26.2\commons-compress-1.26.2.jar;C:\Users\MU\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\MU\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\MU\.m2\repository\org\apache\pdfbox\pdfbox\3.0.4\pdfbox-3.0.4.jar;C:\Users\MU\.m2\repository\org\apache\pdfbox\pdfbox-io\3.0.4\pdfbox-io-3.0.4.jar;C:\Users\MU\.m2\repository\org\apache\pdfbox\fontbox\3.0.4\fontbox-3.0.4.jar;C:\Users\MU\.m2\repository\commons-logging\commons-logging\1.3.4\commons-logging-1.3.4.jar;C:\Users\MU\.m2\repository\com\mysql\mysql-connector-j\8.4.0\mysql-connector-j-8.4.0.jar;C:\Users\MU\.m2\repository\com\google\protobuf\protobuf-java\3.25.1\protobuf-java-3.25.1.jar;C:\Users\MU\.m2\repository\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar;C:\Users\MU\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\MU\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.1.3\junit-jupiter-api-6.1.3.jar;C:\Users\MU\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\MU\.m2\repository\org\junit\platform\junit-platform-commons\6.1.3\junit-platform-commons-6.1.3.jar;C:\Users\MU\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\MU\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\MU\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.1.3\junit-jupiter-engine-6.1.3.jar;C:\Users\MU\.m2\repository\org\junit\platform\junit-platform-engine\6.1.3\junit-platform-engine-6.1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\MU"/>
+    <property name="user.language" value="zh"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="D:\Java\jdk21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\JAVAEE\源码\KnowHub"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\MU\AppData\Local\Temp\surefire13995688669375716538\surefirebooter-20261030094211890_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.8+12-LTS-250"/>
+    <property name="user.name" value="MU"/>
+    <property name="stdout.encoding" value="GBK"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\MU\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\MU\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.8"/>
+    <property name="user.dir" value="D:\JAVAEE\源码\KnowHub"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="GBK"/>
+    <property name="java.library.path" value="D:\Java\jdk21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;d:\Trae CN\resources\app\modules\ai-agent\bin;\\?\C:\Users\MU\.trae-cn\plugins\trae-remote-official\lark\1.0.5\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Go\bin;C:\Program Files (x86)\Microsoft SQL Server\100\Tools\Binn\;C:\Program Files\Microsoft SQL Server\100\Tools\Binn\;C:\Program Files\Microsoft SQL Server\100\DTS\Binn\;D:\LINGO64_18\;D:\Java\jdk21\bin;C:\Program Files\nodejs\;C:\Users\MU\Desktop\Dev-Cpp\MinGW64\bin;D:\maven\apache-maven-3.9.14\bin;D:\MySQL\MySQL Server 8.0\bin;D:\EasyShare\x86\;D:\EasyShare\x64\;D:\微锟斤拷web锟斤拷锟斤拷锟竭癸拷锟斤拷;D:\apache-tomcat-9.0.122-windows-x64\apache-tomcat-9.0.122\bin;D:\MySQL\MySQL Shell 8.0\bin\;C:\Users\MU\AppData\Local\Programs\Python\Launcher\;C:\Users\MU\AppData\Local\Microsoft\WindowsApps;C:\Users\MU\go\bin;C:\Users\MU\AppData\Roaming\npm;D:\cursor\resources\app\bin;D:\锟铰斤拷锟侥硷拷锟斤拷 (8)\PyCharm 2026.2.2\bin;C:\Users\MU\AppData\Local\JetBrains\Toolbox\scripts;D:\CodeBuddy CN\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="GBK"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.8+12-LTS-250"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="nonPositiveMaxCount_returnsEmpty" classname="com.knowhub.util.SnippetUtilTest" time="0.152">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.nonPositiveMaxCount_returnsEmpty(SnippetUtilTest.java:28)
+]]></error>
+  </testcase>
+  <testcase name="sentenceBoundary_questionAndExclamation" classname="com.knowhub.util.SnippetUtilTest" time="0.007">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.sentenceBoundary_questionAndExclamation(SnippetUtilTest.java:57)
+]]></error>
+  </testcase>
+  <testcase name="blankKeyword_returnsOpening" classname="com.knowhub.util.SnippetUtilTest" time="0.002">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.blankKeyword_returnsOpening(SnippetUtilTest.java:35)
+]]></error>
+  </testcase>
+  <testcase name="multipleHits_returnsMultipleSentences" classname="com.knowhub.util.SnippetUtilTest" time="0.002">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.multipleHits_returnsMultipleSentences(SnippetUtilTest.java:68)
+]]></error>
+  </testcase>
+  <testcase name="respectsMaxCount" classname="com.knowhub.util.SnippetUtilTest" time="0.003">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.respectsMaxCount(SnippetUtilTest.java:80)
+]]></error>
+  </testcase>
+  <testcase name="caseInsensitiveForEnglish" classname="com.knowhub.util.SnippetUtilTest" time="0.002">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.caseInsensitiveForEnglish(SnippetUtilTest.java:108)
+]]></error>
+  </testcase>
+  <testcase name="sentenceBoundary_isPeriod" classname="com.knowhub.util.SnippetUtilTest" time="0.002">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.sentenceBoundary_isPeriod(SnippetUtilTest.java:44)
+]]></error>
+  </testcase>
+  <testcase name="blankContent_returnsEmpty" classname="com.knowhub.util.SnippetUtilTest" time="0.001">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.blankContent_returnsEmpty(SnippetUtilTest.java:20)
+]]></error>
+  </testcase>
+  <testcase name="highlightsAllOccurrencesInSameSentence" classname="com.knowhub.util.SnippetUtilTest" time="0.002">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.highlightsAllOccurrencesInSameSentence(SnippetUtilTest.java:96)
+]]></error>
+  </testcase>
+  <testcase name="escapesHtml" classname="com.knowhub.util.SnippetUtilTest" time="0.002">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.escapesHtml(SnippetUtilTest.java:118)
+]]></error>
+  </testcase>
+  <testcase name="noHit_fallsBackToOpening" classname="com.knowhub.util.SnippetUtilTest" time="0.001">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.noHit_fallsBackToOpening(SnippetUtilTest.java:143)
+]]></error>
+  </testcase>
+  <testcase name="wrapsKeywordWithMark" classname="com.knowhub.util.SnippetUtilTest" time="0.001">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.wrapsKeywordWithMark(SnippetUtilTest.java:88)
+]]></error>
+  </testcase>
+  <testcase name="longSentence_isTruncated" classname="com.knowhub.util.SnippetUtilTest" time="0.004">
+    <error message="&apos;java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)&apos;" type="java.lang.NoSuchMethodError"><![CDATA[java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.longSentence_isTruncated(SnippetUtilTest.java:131)
+]]></error>
+  </testcase>
+</testsuite>

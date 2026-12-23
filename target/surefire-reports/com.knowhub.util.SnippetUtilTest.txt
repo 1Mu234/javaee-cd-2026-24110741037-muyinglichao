@@ -1,0 +1,56 @@
+-------------------------------------------------------------------------------
+Test set: com.knowhub.util.SnippetUtilTest
+-------------------------------------------------------------------------------
+Tests run: 13, Failures: 0, Errors: 13, Skipped: 0, Time elapsed: 0.317 s <<< FAILURE! -- in com.knowhub.util.SnippetUtilTest
+com.knowhub.util.SnippetUtilTest.nonPositiveMaxCount_returnsEmpty -- Time elapsed: 0.152 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.nonPositiveMaxCount_returnsEmpty(SnippetUtilTest.java:28)
+
+com.knowhub.util.SnippetUtilTest.sentenceBoundary_questionAndExclamation -- Time elapsed: 0.007 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.sentenceBoundary_questionAndExclamation(SnippetUtilTest.java:57)
+
+com.knowhub.util.SnippetUtilTest.blankKeyword_returnsOpening -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.blankKeyword_returnsOpening(SnippetUtilTest.java:35)
+
+com.knowhub.util.SnippetUtilTest.multipleHits_returnsMultipleSentences -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.multipleHits_returnsMultipleSentences(SnippetUtilTest.java:68)
+
+com.knowhub.util.SnippetUtilTest.respectsMaxCount -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.respectsMaxCount(SnippetUtilTest.java:80)
+
+com.knowhub.util.SnippetUtilTest.caseInsensitiveForEnglish -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.caseInsensitiveForEnglish(SnippetUtilTest.java:108)
+
+com.knowhub.util.SnippetUtilTest.sentenceBoundary_isPeriod -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.sentenceBoundary_isPeriod(SnippetUtilTest.java:44)
+
+com.knowhub.util.SnippetUtilTest.blankContent_returnsEmpty -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.blankContent_returnsEmpty(SnippetUtilTest.java:20)
+
+com.knowhub.util.SnippetUtilTest.highlightsAllOccurrencesInSameSentence -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.highlightsAllOccurrencesInSameSentence(SnippetUtilTest.java:96)
+
+com.knowhub.util.SnippetUtilTest.escapesHtml -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.escapesHtml(SnippetUtilTest.java:118)
+
+com.knowhub.util.SnippetUtilTest.noHit_fallsBackToOpening -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.noHit_fallsBackToOpening(SnippetUtilTest.java:143)
+
+com.knowhub.util.SnippetUtilTest.wrapsKeywordWithMark -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.wrapsKeywordWithMark(SnippetUtilTest.java:88)
+
+com.knowhub.util.SnippetUtilTest.longSentence_isTruncated -- Time elapsed: 0.004 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.util.List com.knowhub.util.SnippetUtil.extractAll(java.lang.String, java.lang.String, int)'
+	at com.knowhub.util.SnippetUtilTest.longSentence_isTruncated(SnippetUtilTest.java:131)
+
