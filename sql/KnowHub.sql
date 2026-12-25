@@ -31,6 +31,7 @@ CREATE TABLE categories (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 -- ---------------- documents ----------------
+-- 说明：upload_time 即 created_at 语义（文档上传/创建时间），用于按时间倒序排序
 CREATE TABLE documents (
     id            INT AUTO_INCREMENT PRIMARY KEY,
     title         VARCHAR(256) NOT NULL,

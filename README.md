@@ -5,15 +5,13 @@
 
 ## 技术栈
 
-| 层次 | 技术 |
-|---|---|
-| 运行环境 | JDK 21、Tomcat 10+（Jakarta EE 命名空间）、Maven |
-| Web 层 | Jakarta Servlet、JSP + JSTL |
-| 数据层 | MySQL 8 + HikariCP 连接池（可切换 ArrayList 内存 Mock）|
-| 文档解析 | Apache POI（DOCX）、Apache PDFBox（PDF）|
-| 检索 | Elasticsearch（可选，未启动时自动降级为数据库 LIKE）|
-| AI 问答 | OpenAI 兼容接口（硅基流动 / Ollama 等，用户可在页面配置自己的 Key）|
-| 安全 | PBKDF2WithHmacSHA256 密码哈希、登录拦截 Filter、用户审批授权 |
+- **运行环境**：JDK 21、Tomcat 10+（Jakarta EE 命名空间）、Maven 3.8+
+- **Web 层**：Jakarta Servlet、JSP + JSTL
+- **数据层**：MySQL 8 + HikariCP 连接池（可切换 ArrayList 内存 Mock，一键免数据库运行）
+- **文档解析**：Apache POI（DOCX）、Apache PDFBox（PDF）
+- **检索**：Elasticsearch（可选，未启动时自动降级为数据库参数化 LIKE）
+- **AI 问答**：OpenAI 兼容接口（硅基流动 / Ollama 等，用户可在页面配置自己的 Key）
+- **安全**：PBKDF2WithHmacSHA256 密码哈希、登录拦截 Filter、用户审批授权
 
 ## 功能清单
 
